@@ -12,4 +12,4 @@ A Python desktop app for exploring the digits of π.
 pip install -r requirements.txt
 python pi_explorer_en.py
 
-made with clode
+made with claude
